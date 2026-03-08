@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>GeoNode-VZ | Pollito Sísmico</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#FFEB3B">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mqtt/4.3.7/mqtt.min.js"></script>
+    
+    <style>
+        :root {
+            --chick-color: #FFF176;
+            --beak-color: #FF9800;
+        }
+
+        body { 
+            background: #FFEB3B; 
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh; 
+            margin: 0; 
+            overflow: hidden; 
+        }
+
+        /* Burbuja de Texto Estilo Kawaii */
+        .bubble {
+            background: white;
+            padding: 15px 25px;
+            border-radius: 25px;
+            position: relative;
+            margin-bottom: 30px;
+            border: 4px solid #333;
+            font-weight: bold;
+            font-size: 1.4rem;
+            text-align: center;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.1);
+        }
+
+        .bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            border-width: 20px 15px 0;
+            border-style: solid;
+            border-color: #333 transparent;
+            display: block;
+            width: 0;
+            transform: translateX(-50%);
+        }
+
+        /* Contenedor del Pollito */
+        .chick-container {
+            position: relative;
+            width: 180px;
+            height: 180px;
+        }
+
+        /* Cuerpo del Pollito */
+        .chick-body {
+            width: 150px;
+            height: 160px;
+            background: var(--chick-color);
+            border-radius: 50% 50% 45% 45%;
+            position: absolute;
+            bottom: 0;
+            left: 15px;
+            border: 5px solid #FBC02D;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Ojos */
+        .eye {
+            width: 18px;
+            height: 18px;
+            background: #333;
+            border-radius: 50%;
+            position: absolute;
+            top: 65px;
+            animation: blink 4s infinite;
+        }
+        .eye.left { left:

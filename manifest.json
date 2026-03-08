@@ -1,0 +1,15 @@
+{
+  "name": "GeoNode Pollito Sísmico",
+  "short_name": "GeoNode",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFEB3B",
+  "theme_color": "#FFEB3B",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
